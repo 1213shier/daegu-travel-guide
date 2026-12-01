@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>대구 여행 가이드 · 大邱旅行指南</title>
+<meta name="description" content="대구의 명소, 미식, 여행 코스와 교통 정보를 한눈에. 大邱景点、美食、路线与交通信息一站看全。" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- 스크롤 진행 표시 / 滚动进度条 -->
+<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+<!-- 상단 내비게이션 / 顶部导航 -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="대구 여행 가이드 홈 / 大邱旅行指南首页">
+      <span class="brand-mark" aria-hidden="true">대</span>
+      <span class="brand-text">
+        <strong lang="ko">대구 여행 가이드</strong>
+        <small lang="zh-CN">大邱旅行指南</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="주요 메뉴 / 主要菜单">
+      <a href="#about" class="nav-link"><span lang="ko">도시 소개</span><span lang="zh-CN">城市简介</span></a>
+      <a href="#spots" class="nav-link"><span lang="ko">명소</span><span lang="zh-CN">景点</span></a>
+      <a href="#food" class="nav-link"><span lang="ko">미식</span><span lang="zh-CN">美食</span></a>
+      <a href="#course" class="nav-link"><span lang="ko">코스</span><span lang="zh-CN">路线</span></a>
+      <a href="#budget" class="nav-link"><span lang="ko">예산</span><span lang="zh-CN">预算</span></a>
+      <a href="#transport" class="nav-link"><span lang="ko">교통</span><span lang="zh-CN">交通</span></a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기 / 打开菜单" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 히어로 / 首屏 -->
+  <section class="hero" id="hero">
+    <img class="hero-img" src="images/hero.png" alt="대구 시내 전경 / 大邱市区全景" />
+    <div class="hero-veil"></div>
+    <div class="hero-content">
+      <p class="hero-kicker">
+        <span lang="ko">대한민국 · 대구광역시</span>
+        <span lang="zh-CN">韩国 · 大邱广域市</span>
+      </p>
+      <h1 class="hero-title">
+        <span lang="ko">오래된 도시,<br />새로운 하루</span>
+        <span lang="zh-CN">老城，<br />新的一天</span>
+      </h1>
+      <p class="hero-sub">
+        <span lang="ko">골목과 시장, 산과 호수. 하루로는 부족한 도시.</span>
+        <span lang="zh-CN">胡同与市场，山与湖。一天不够走的城市。</span>
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#course">
+          <span lang="ko">여행 코스 보기</span>
+          <span lang="zh-CN">查看推荐路线</span>
+        </a>
+        <a class="btn btn-ghost" href="#spots">
+          <span lang="ko">명소 둘러보기</span>
+          <span lang="zh-CN">浏览景点</span>
+        </a>
+      </div>
+      <ul class="hero-facts">
+        <li><span lang="ko">서울에서 KTX 1시간 40분</span><span lang="zh-CN">首尔乘 KTX 1 小时 40 分</span></li>
+        <li><span lang="ko">사계절 여행지</span><span lang="zh-CN">四季皆宜</span></li>
+        <li><span lang="ko">낮에는 시장, 밤에는 야경</span><span lang="zh-CN">白天逛市场，夜晚看夜景</span></li>
+      </ul>
+    </div>
+    <a class="scroll-hint" href="#about" aria-label="아래로 스크롤 / 向下滚动">
+      <span lang="ko">아래로</span><span lang="zh-CN">向下</span>
+    </a>
+  </section>
+
+  <!-- 도시 소개 / 城市简介 -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow"><span lang="ko">01 · 도시 소개</span><span lang="zh-CN">01 · 城市简介</span></p>
+        <h2 class="section-title">
+          <span lang="ko">대구는 어떤 도시인가요?</span>
+          <span lang="zh-CN">大邱是一座怎样的城市？</span>
+        </p>
+        <p class="lede">
+          <span lang="ko">대구는 분지 지형 위에 자리한 도시입니다. 그래서 여름은 유난히 덥고, 산과 호수가 가까워 하루 안에 자연과 시내를 함께 볼 수 있습니다. 조선 시대의 골목과 60년 된 시장, 그리고 젊은 사람들이 채운 거리 공연이 같은 동네에 있습니다.</span>
+          <span lang="zh-CN">大邱坐落于盆地之中，因此夏天格外炎热，而群山与湖泊近在咫尺，一天之内既能看自然也能逛市区。朝鲜时代的胡同、开了六十年的老市场，与年轻人撑起的街头表演，就住在同一条街上。</span>
+        </p>
+      </header>
+
+      <div class="stats reveal">
+        <div class="stat">
+          <strong>240<span class="unit">만 명 / 万人</span></strong>
+          <p><span lang="ko">인구 규모</span><span lang="zh-CN">人口规模</span></p>
+        </div>
+        <div class="stat">
+          <strong>883<span class="unit">km²</span></strong>
+          <p><span lang="ko">도시 면적</span><span lang="zh-CN">城市面积</span></p>
+        </div>
+        <div class="stat">
+          <strong>14.6<span class="unit">℃</span></strong>
+          <p><span lang="ko">연평균 기온</span><span lang="zh-CN">年平均气温</span></p>
+        </div>
+        <div class="stat">
+          <strong>1<span class="unit">h 40</span></strong>
+          <p><span lang="ko">서울에서 KTX</span><span lang="zh-CN">首尔乘 KTX</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 명소 / 景点 -->
+  <section class="section section-alt" id="spots">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow"><span lang="ko">02 · 명소</span><span lang="zh-CN">02 · 景点</span></p>
+        <h2 class="section-title">
+          <span lang="ko">가볼 만한 여섯 곳</span>
+          <span lang="zh-CN">值得一去的六个地方</span>
+        </p>
+        <p class="lede">
+          <span lang="ko">테마를 골라 원하는 분위기의 장소만 볼 수 있습니다.</span>
+          <span lang="zh-CN">选择主题，只看符合你心情的地点。</span>
+        </p>
+      </header>
+
+      <div class="filters reveal" role="group" aria-label="테마 필터 / 主题筛选">
+        <button class="chip is-active" data-filter="all"><span lang="ko">전체</span><span lang="zh-CN">全部</span></button>
+        <button class="chip" data-filter="night"><span lang="ko">야경</span><span lang="zh-CN">夜景</span></button>
+        <button class="chip" data-filter="food"><span lang="ko">미식</span><span lang="zh-CN">美食</span></button>
+        <button class="chip" data-filter="nature"><span lang="ko">자연</span><span lang="zh-CN">自然</span></button>
+        <button class="chip" data-filter="culture"><span lang="ko">문화</span><span lang="zh-CN">文化</span></button>
+      </div>
+
+      <div class="spot-grid">
+        <article class="spot-card reveal" data-theme="night culture">
+          <figure class="spot-media">
+            <img src="images/dongseongno.png" alt="동성로 거리 야경 / 东城路街区夜景" loading="lazy" />
+            <span class="spot-no">01</span>
+          </figure>
+          <div class="spot-body">
+            <h3><span lang="ko">동성로</span><span lang="zh-CN">东城路</span></h3>
+            <p class="spot-desc">
+              <span lang="ko">대구 최대 번화가. 쇼핑, 먹거리, 거리 공연이 밤늦게까지 이어집니다.</span>
+              <span lang="zh-CN">大邱最大的商圈，购物、吃喝与街头表演热闹到深夜。</span>
+            </p>
+            <ul class="tags">
+              <li><span lang="ko">시내</span><span lang="zh-CN">市中心</span></li>
+              <li><span lang="ko">2~3시간</span><span lang="zh-CN">2—3 小时</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="spot-card reveal" data-theme="food culture">
+          <figure class="spot-media">
+            <img src="images/seomun.png" alt="서문시장 야시장 / 西门市场夜市" loading="lazy" />
+            <span class="spot-no">02</span>
+          </figure>
+          <div class="spot-body">
+            <h3><span lang="ko">서문시장</span><span lang="zh-CN">西门市场</span></h3>
+            <p class="spot-desc">
+              <span lang="ko">60년이 넘은 전통시장. 저녁에 열리는 야시장에서 막창과 납작만두를 꼭 드세요.</span>
+              <span lang="zh-CN">六十多年的传统市场，夜市里的烤肠和扁饺子一定要尝。</span>
+            </p>
+            <ul class="tags">
+              <li><span lang="ko">야시장</span><span lang="zh-CN">夜市</span></li>
+              <li><span lang="ko">1~2시간</span><span lang="zh-CN">1—2 小时</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="spot-card reveal" data-theme="nature">
+          <figure class="spot-media">
+            <img src="images/palgong.png" alt="팔공산 단풍과 케이블카 / 八公山红叶与缆车" loading="lazy" />
+            <span class="spot-no">03</span>
+          </figure>
+          <div class="spot-body">
+            <h3><span lang="ko">팔공산</span><span lang="zh-CN">八公山</span></h3>
+            <p class="spot-desc">
+              <span lang="ko">케이블카를 타고 오르면 시내가 한눈에 들어옵니다. 가을 단풍이 특히 좋습니다.</span>
+              <span lang="zh-CN">乘缆车上山可俯瞰整个市区，秋天的红叶尤其好看。</span>
+            </p>
+            <ul class="tags">
+              <li><span lang="ko">자연</span><span lang="zh-CN">自然</span></li>
+              <li><span lang="ko">반나절</span><span lang="zh-CN">半天</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="spot-card reveal" data-theme="culture">
+          <figure class="spot-media">
+            <img src="images/gwangseok.png" alt="김광석 다시 그리기 길 벽화 / 金光石纪念街壁画" loading="lazy" />
+            <span class="spot-no">04</span>
+          </figure>
+          <div class="spot-body">
+            <h3><span lang="ko">김광석 다시 그리기 길</span><span lang="zh-CN">金光石纪念街</span></h3>
+            <p class="spot-desc">
+              <span lang="ko">골목 벽화와 기타 소리가 흐르는 조용한 길. 사진 찍기 좋은 장소입니다.</span>
+              <span lang="zh-CN">壁画小巷里飘着吉他声，安静又好拍照。</span>
+            </p>
+            <ul class="tags">
+              <li><span lang="ko">문화</span><span lang="zh-CN">文化</span></li>
+              <li><span lang="ko">1시간</span><span lang="zh-CN">1 小时</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="spot-card reveal" data-theme="night nature">
+          <figure class="spot-media">
+            <img src="images/apsan.png" alt="앞산 전망대 야경 / 前山展望台夜景" loading="lazy" />
+            <span class="spot-no">05</span>
+          </figure>
+          <div class="spot-body">
+            <h3><span lang="ko">앞산 전망대</span><span lang="zh-CN">前山展望台</span></h3>
+            <p class="spot-desc">
+              <span lang="ko">시내 야경을 가장 잘 보는 곳. 해질 무렵에 올라가면 낮과 밤을 함께 볼 수 있습니다.</span>
+              <span lang="zh-CN">看市区夜景最好的地方，日落前上去能同时看到昼与夜。</span>
+            </p>
+            <ul class="tags">
+              <li><span lang="ko">야경</span><span lang="zh-CN">夜景</span></li>
+              <li><span lang="ko">1~2시간</span><span lang="zh-CN">1—2 小时</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="spot-card reveal" data-theme="night food">
+          <figure class="spot-media">
+            <img src="images/susung.png" alt="수성못 호수 야경 / 寿城池湖畔夜景" loading="lazy" />
+            <span class="spot-no">06</span>
+          </figure>
+          <div class="spot-body">
+            <h3><span lang="ko">수성못</span><span lang="zh-CN">寿城池</span></h3>
+            <p class="spot-desc">
+              <span lang="ko">호수를 따라 산책하고 카페에서 쉬어 가기 좋습니다. 밤에는 물 위에 불빛이 번집니다.</span>
+              <span lang="zh-CN">沿湖散步、在咖啡街小坐都很舒服，夜里灯影铺在水面上。</span>
+            </p>
+            <ul class="tags">
+              <li><span lang="ko">호수</span><span lang="zh-CN">湖畔</span></li>
+              <li><span lang="ko">1~2시간</span><span lang="zh-CN">1—2 小时</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote" hidden>
+        <span lang="ko">선택한 테마에 맞는 장소가 없습니다.</span>
+        <span lang="zh-CN">没有符合该主题的地点。</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- 미식 / 美食 -->
+  <section class="section" id="food">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow"><span lang="ko">03 · 미식</span><span lang="zh-CN">03 · 美食</span></p>
+        <h2 class="section-title">
+          <span lang="ko">대구에서 꼭 먹어야 할 네 가지</span>
+          <span lang="zh-CN">来大邱必吃的四样</span>
+        </p>
+      </header>
+
+      <ol class="food-list">
+        <li class="food-item reveal">
+          <span class="food-no">01</span>
+          <div class="food-main">
+            <h3><span lang="ko">막창</span><span lang="zh-CN">烤肠</span></h3>
+            <p><span lang="ko">숯불에 구워 쌈에 싸 먹는 대구의 대표 야식. 시장 골목에서 가장 많이 보게 되는 음식입니다.</span><span lang="zh-CN">炭火烤好后包着菜叶吃，是大邱的代表夜宵，市场小巷里最常见的一道。</span></p>
+          </div>
+          <div class="food-price">
+            <strong>13,000<span class="unit">원 / 韩元</span></strong>
+            <small><span lang="ko">1인분 기준</span><span lang="zh-CN">每人份</span></small>
+          </div>
+        </li>
+        <li class="food-item reveal">
+          <span class="food-no">02</span>
+          <div class="food-main">
+            <h3><span lang="ko">동인동 찜갈비</span><span lang="zh-CN">东仁洞炖排骨</span></h3>
+            <p><span lang="ko">매콤한 양념에 오래 익힌 갈비. 양이 많아 두 명 이상이 함께 주문하는 경우가 많습니다.</span><span lang="zh-CN">用辣酱慢炖的排骨，分量大，通常两人以上一起点。</span></p>
+          </div>
+          <div class="food-price">
+            <strong>15,000<span class="unit">원 / 韩元</span></strong>
+            <small><span lang="ko">1인분 기준</span><span lang="zh-CN">每人份</span></small>
+          </div>
+        </li>
+        <li class="food-item reveal">
+          <span class="food-no">03</span>
+          <div class="food-main">
+            <h3><span lang="ko">납작만두</span><span lang="zh-CN">扁饺子</span></h3>
+            <p><span lang="ko">얇은 피에 부추와 당면을 넣어 노릇하게 지진 만두. 시장에서 몇 개씩 사 먹기 좋습니다.</span><span lang="zh-CN">薄皮包着韭菜和粉丝煎得酥脆，在市场买几个边走边吃刚好。</span></p>
+          </div>
+          <div class="food-price">
+            <strong>4,000<span class="unit">원 / 韩元</span></strong>
+            <small><span lang="ko">한 봉지 기준</span><span lang="zh-CN">每袋</span></small>
+          </div>
+        </li>
+        <li class="food-item reveal">
+          <span class="food-no">04</span>
+          <div class="food-main">
+            <h3><span lang="ko">뭉티기</span><span lang="zh-CN">生拌牛肉</span></h3>
+            <p><span lang="ko">신선한 한우를 잘게 썰어 참기름에 무친 대구식 육회. 처음이라면 작은 크기로 주문해 보세요.</span><span lang="zh-CN">大邱式生牛肉：切细后拌香油。第一次尝试可以点小份。</span></p>
+          </div>
+          <div class="food-price">
+            <strong>25,000<span class="unit">원 / 韩元</span></strong>
+            <small><span lang="ko">1인분 기준</span><span lang="zh-CN">每人份</span></small>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 추천 코스 / 推荐路线 -->
+  <section class="section section-dark" id="course">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow"><span lang="ko">04 · 코스</span><span lang="zh-CN">04 · 路线</span></p>
+        <h2 class="section-title">
+          <span lang="ko">하루, 또는 두 하루</span>
+          <span lang="zh-CN">一天，或者两天</span>
+        </p>
+      </header>
+
+      <div class="tabs reveal" role="tablist" aria-label="코스 선택 / 选择路线">
+        <button class="tab is-active" role="tab" aria-selected="true" data-route="one">
+          <span lang="ko">1일 코스</span><span lang="zh-CN">一日路线</span>
+        </button>
+        <button class="tab" role="tab" aria-selected="false" data-route="two">
+          <span lang="ko">2일 코스</span><span lang="zh-CN">两日路线</span>
+        </button>
+      </div>
+
+      <div class="route-panel is-active" id="route-one">
+        <p class="route-note">
+          <span lang="ko">시내를 중심으로 걷고, 마지막에 야경으로 마무리하는 하루입니다.</span>
+          <span lang="zh-CN">以市区步行为主，最后用夜景收尾的一天。</span>
+        </p>
+        <ol class="timeline">
+          <li><span class="time">09:00</span><div><h4><span lang="ko">김광석 다시 그리기 길</span><span lang="zh-CN">金光石纪念街</span></h4><p><span lang="ko">조용한 골목에서 시작</span><span lang="zh-CN">从安静的小巷开始</span></p></div></li>
+          <li><span class="time">11:00</span><div><h4><span lang="ko">동성로</span><span lang="zh-CN">东城路</span></h4><p><span lang="ko">구경과 점심</span><span lang="zh-CN">逛街与午餐</span></p></div></li>
+          <li><span class="time">14:00</span><div><h4><span lang="ko">서문시장</span><span lang="zh-CN">西门市场</span></h4><p><span lang="ko">납작만두, 시장 구경</span><span lang="zh-CN">扁饺子与市场闲逛</span></p></div></li>
+          <li><span class="time">16:30</span><div><h4><span lang="ko">수성못</span><span lang="zh-CN">寿城池</span></h4><p><span lang="ko">산책과 카페</span><span lang="zh-CN">散步与咖啡</span></p></div></li>
+          <li><span class="time">19:00</span><div><h4><span lang="ko">앞산 전망대</span><span lang="zh-CN">前山展望台</span></h4><p><span lang="ko">야경으로 하루 마무리</span><span lang="zh-CN">以夜景结束这一天</span></p></div></li>
+        </ol>
+      </div>
+
+      <div class="route-panel" id="route-two">
+        <p class="route-note">
+          <span lang="ko">첫날은 시내, 둘째 날은 산. 이동 시간을 넉넉히 잡은 일정입니다.</span>
+          <span lang="zh-CN">第一天市区，第二天上山，留足移动时间。</span>
+        </p>
+        <div class="day-block">
+          <h4 class="day-title"><span lang="ko">1일 차 · 시내</span><span lang="zh-CN">第一天 · 市区</span></h4>
+          <ol class="timeline">
+            <li><span class="time">10:00</span><div><h4><span lang="ko">김광석길 → 동성로</span><span lang="zh-CN">金光石街 → 东城路</span></h4><p><span lang="ko">도보 이동</span><span lang="zh-CN">步行移动</span></p></div></li>
+            <li><span class="time">18:00</span><div><h4><span lang="ko">서문시장 야시장</span><span lang="zh-CN">西门市场夜市</span></h4><p><span lang="ko">저녁 식사</span><span lang="zh-CN">晚餐</span></p></div></li>
+            <li><span class="time">20:30</span><div><h4><span lang="ko">수성못 야경</span><span lang="zh-CN">寿城池夜景</span></h4><p><span lang="ko">호수 산책</span><span lang="zh-CN">湖畔散步</span></p></div></li>
+          </ol>
+        </div>
+        <div class="day-block">
+          <h4 class="day-title"><span lang="ko">2일 차 · 팔공산</span><span lang="zh-CN">第二天 · 八公山</span></h4>
+          <ol class="timeline">
+            <li><span class="time">09:30</span><div><h4><span lang="ko">동화사</span><span lang="zh-CN">桐华寺</span></h4><p><span lang="ko">사찰 산책</span><span lang="zh-CN">寺院漫步</span></p></div></li>
+            <li><span class="time">12:00</span><div><h4><span lang="ko">팔공산 케이블카</span><span lang="zh-CN">八公山缆车</span></h4><p><span lang="ko">전망과 단풍</span><span lang="zh-CN">观景与红叶</span></p></div></li>
+            <li><span class="time">15:00</span><div><h4><span lang="ko">산 아래 식당</span><span lang="zh-CN">山下餐厅</span></h4><p><span lang="ko">느긋한 식사</span><span lang="zh-CN">慢慢吃一顿</span></p></div></li>
+            <li><span class="time">18:00</span><div><h4><span lang="ko">시내 복귀</span><span lang="zh-CN">返回市区</span></h4><p><span lang="ko">버스 또는 택시</span><span lang="zh-CN">公交或出租车</span></p></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 예산 계산 / 预算计算 -->
+  <section class="section" id="budget">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow"><span lang="ko">05 · 예산</span><span lang="zh-CN">05 · 预算</span></p>
+        <h2 class="section-title">
+          <span lang="ko">여행 예산 계산기</span>
+          <span lang="zh-CN">旅行预算计算器</span>
+        </p>
+        <p class="lede">
+          <span lang="ko">숙박과 식사, 교통을 포함한 대략적인 1인 비용입니다. 값을 고르면 바로 계산됩니다.</span>
+          <span lang="zh-CN">含住宿、餐饮与交通的大致人均花费，选择后即时计算。</span>
+        </p>
+      </header>
+
+      <div class="calc reveal">
+        <div class="calc-form">
+          <div class="field">
+            <label for="styleSelect">
+              <span lang="ko">여행 스타일</span>
+              <span lang="zh-CN">旅行方式</span>
+            </label>
+            <select id="styleSelect">
+              <option value="60000">알뜰 · 1일 60,000원 / 实惠 · 每天 60,000 韩元</option>
+              <option value="110000" selected>보통 · 1일 110,000원 / 标准 · 每天 110,000 韩元</option>
+              <option value="180000">여유 · 1일 180,000원 / 舒适 · 每天 180,000 韩元</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="daysRange">
+              <span lang="ko">며칠 머무나요?</span>
+              <span lang="zh-CN">停留几天？</span>
+            </label>
+            <div class="range-row">
+              <input type="range" id="daysRange" min="1" max="5" value="2" />
+              <output id="daysOut">2<span lang="ko">일</span><span lang="zh-CN">天</span></output>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="peopleSelect">
+              <span lang="ko">인원</span>
+              <span lang="zh-CN">人数</span>
+            </label>
+            <select id="peopleSelect">
+              <option value="1" selected>1명 / 1人</option>
+              <option value="2">2명 / 2人</option>
+              <option value="3">3명 / 3人</option>
+              <option value="4">4명 / 4人</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="calc-result" aria-live="polite">
+          <p class="calc-label"><span lang="ko">예상 총 비용</span><span lang="zh-CN">预计总花费</span></p>
+          <p class="calc-total"><span id="totalOut">440,000</span><span class="won">원 / 韩元</span></p>
+          <p class="calc-per"><span class="calc-per-label">1인당 / 人均</span> <strong id="perOut">440,000</strong> <span class="unit">원 / 韩元</span></p>
+          <p class="calc-note">
+            <span lang="ko">예시 금액입니다. 실제 비용과 다를 수 있습니다.</span>
+            <span lang="zh-CN">仅为示例金额，实际花费可能不同。</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 교통 / 交通 -->
+  <section class="section section-alt" id="transport">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow"><span lang="ko">06 · 교통</span><span lang="zh-CN">06 · 交通</span></p>
+        <h2 class="section-title">
+          <span lang="ko">도시 안에서 움직이는 법</span>
+          <span lang="zh-CN">在城里怎么走</span>
+        </p>
+      </header>
+
+      <div class="transport-grid">
+        <article class="trans-card reveal">
+          <h3><span lang="ko">KTX · SRT</span><span lang="zh-CN">高速铁路</span></h3>
+          <p><span lang="ko">서울에서 약 1시간 40분. 동대구역에서 지하철 1호선으로 바로 연결됩니다.</span><span lang="zh-CN">从首尔约 1 小时 40 分，东大邱站可直接换乘地铁 1 号线。</span></p>
+        </article>
+        <article class="trans-card reveal">
+          <h3><span lang="ko">지하철 1·2·3호선</span><span lang="zh-CN">地铁 1·2·3 号线</span></h3>
+          <p><span lang="ko">한 번 승차에 1,500원 안팎. 3호선은 시내 주요 명소를 이어 줍니다.</span><span lang="zh-CN">单程约 1,500 韩元，3 号线串联市区主要景点。</span></p>
+        </article>
+        <article class="trans-card reveal">
+          <h3><span lang="ko">시내버스 · 택시</span><span lang="zh-CN">公交与出租车</span></h3>
+          <p><span lang="ko">택시 기본요금은 4,500원 안팎. 밤에는 택시가 더 빠를 때가 많습니다.</span><span lang="zh-CN">出租车起步价约 4,500 韩元，夜里打车往往更快。</span></p>
+        </article>
+        <article class="trans-card reveal">
+          <h3><span lang="ko">대구국제공항</span><span lang="zh-CN">大邱国际机场</span></h3>
+          <p><span lang="ko">시내에서 지하철로 20분 안팎. 공항철도 대신 지하철과 버스를 이용합니다.</span><span lang="zh-CN">距市区地铁约 20 分钟，机场出行主要靠地铁和公交。</span></p>
+        </article>
+      </div>
+
+      <div class="tips reveal">
+        <h3><span lang="ko">작은 팁 다섯 가지</span><span lang="zh-CN">五条小贴士</span></h3>
+        <ul>
+          <li><span lang="ko"><strong>교통카드</strong> 하나면 지하철과 버스를 함께 탈 수 있습니다. 편의점에서 삽니다.</span><span lang="zh-CN">一张<strong>交通卡</strong>地铁公交通用，便利店就能买到。</span></li>
+          <li><span lang="ko"><strong>7~8월</strong>은 대구가 가장 더운 시기입니다. 낮 활동을 줄이고 저녁에 움직이세요.</span><span lang="zh-CN"><strong>7—8 月</strong>是大邱最热的时候，减少白天活动，改在傍晚出门。</span></li>
+          <li><span lang="ko"><strong>서문시장 야시장</strong>은 저녁 7시 이후에 가장 활발합니다.</span><span lang="zh-CN"><strong>西门市场夜市</strong>晚上 7 点后才最热闹。</span></li>
+          <li><span lang="ko">관광안내소에서 <strong>무료 지도</strong>와 교통 안내를 받을 수 있습니다.</span><span lang="zh-CN">旅游咨询处可免费领取<strong>地图</strong>和交通指南。</span></li>
+          <li><span lang="ko">식당에서는 <strong>“주세요”, “감사합니다”</strong> 정도의 짧은 존댓말이면 충분합니다.</span><span lang="zh-CN">在餐厅用<strong>“주세요”“감사합니다”</strong>这样的简短敬语就够用了。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-title"><span lang="ko">대구 여행 가이드</span><span lang="zh-CN">大邱旅行指南</span></p>
+      <p class="footer-sub">
+        <span lang="ko">웹 프로그래밍 수업 프로젝트 · 안내용으로 만든 페이지입니다.</span>
+        <span lang="zh-CN">网页编程课程项目 · 仅作旅行参考。</span>
+      </p>
+    </div>
+    <p class="footer-note">
+      <span lang="ko">이미지는 AI로 생성한 삽화이며 실제 모습과 다를 수 있습니다.</span>
+      <span lang="zh-CN">图片为 AI 生成的插画，可能与实景不同。</span>
+    </p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="맨 위로 / 回到顶部">
+  <span lang="ko">위로</span><span lang="zh-CN">顶部</span>
+</button>
+
+<script src="app.js"></script>
+</body>
+</html>
+
